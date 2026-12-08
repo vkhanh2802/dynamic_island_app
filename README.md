@@ -5,17 +5,13 @@
 **Dynamic Island phong cách Liquid Glass cho Windows 10 / 11**  
 Điều khiển nhạc trình duyệt · Lời bài hát đồng bộ · Chọn loa phát · Gửi & nhận file qua QR
 
-[![Latest Release](https://img.shields.io/github/v/release/vkhanh2802/dynamic_island_app?style=for-the-badge&color=34d399&label=Phiên%20bản)](https://github.com/vkhanh2802/dynamic_island_app/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/vkhanh2802/dynamic_island_app/total?style=for-the-badge&color=38bdf8&label=Lượt%20tải)](https://github.com/vkhanh2802/dynamic_island_app/releases)
+![Latest Release](https://img.shields.io/github/v/release/vkhanh2802/dynamic_island_app?style=for-the-badge&color=34d399&label=Phiên%20bản)
 ![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![Installer Size](https://img.shields.io/badge/Bộ%20cài-~2.5%20MB-6366f1?style=for-the-badge)
 
 <br />
 
 ### [⬇️ Tải Island Tools mới nhất cho Windows](https://github.com/vkhanh2802/dynamic_island_app/releases/latest)
-
-<sub>Cài 1 lần · Tự động cập nhật qua khay hệ thống · Không cần cài extension trình duyệt</sub>
-
 <!-- Nếu muốn thêm ảnh/GIF minh họa, tải ảnh lên repo này rồi bỏ chú thích dòng dưới:
 <br />
 <img src="preview.png" alt="Island Tools Preview" width="680" />
